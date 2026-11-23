@@ -12,23 +12,23 @@ class AiProxyService < Formula
   # release — bump it by cutting a release, never by hand.
   on_macos do
     on_arm do
-      url "https://github.com/veildawn/ai-proxy-releases/releases/download/v0.51.4/ai-proxy-service_0.51.4_darwin_arm64.tar.gz"
-      sha256 "e9533fb9f70220fab713542799df176c1c43530b7067dc4b73d74c887d932164"
+      url "https://github.com/veildawn/ai-proxy-releases/releases/download/v0.51.5/ai-proxy-service_0.51.5_darwin_arm64.tar.gz"
+      sha256 "d0c3e0ba5da852f6b2831ff573ec2ca2517ca53321a7fd311d11d07fd03a94fa"
     end
     on_intel do
-      url "https://github.com/veildawn/ai-proxy-releases/releases/download/v0.51.4/ai-proxy-service_0.51.4_darwin_amd64.tar.gz"
-      sha256 "de9e856c91851bc8d8e3e6bbcc6db5508480e9d3484ec351a88e00c663ea209d"
+      url "https://github.com/veildawn/ai-proxy-releases/releases/download/v0.51.5/ai-proxy-service_0.51.5_darwin_amd64.tar.gz"
+      sha256 "96a743f06222e6c2b9d7ff2b0ef579c4ba24ea490addb02fe3494b2840a07122"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/veildawn/ai-proxy-releases/releases/download/v0.51.4/ai-proxy-service_0.51.4_linux_arm64.tar.gz"
-      sha256 "2c40849ab64f5c65bd60010bb6c9ca69febfbb1b26f8c575c3214300798e8688"
+      url "https://github.com/veildawn/ai-proxy-releases/releases/download/v0.51.5/ai-proxy-service_0.51.5_linux_arm64.tar.gz"
+      sha256 "518cb01ee27177f0f3daed361e8440ada3bdbfa011eed9e607e4648782d06c7d"
     end
     on_intel do
-      url "https://github.com/veildawn/ai-proxy-releases/releases/download/v0.51.4/ai-proxy-service_0.51.4_linux_amd64.tar.gz"
-      sha256 "b5f6129e9eee70b7e455c89c7c4f11c2d135e62f53f70a7cc49f3a7f026b4e06"
+      url "https://github.com/veildawn/ai-proxy-releases/releases/download/v0.51.5/ai-proxy-service_0.51.5_linux_amd64.tar.gz"
+      sha256 "93985308649b1e13bc5fabb930b3293c06183cf529d626b0773a1e9734ac124b"
     end
   end
 
